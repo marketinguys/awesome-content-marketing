@@ -41,6 +41,7 @@
 * **[LinkedIn Articles](https://www.linkedin.com/)** - A professional platform for distributing thought leadership content.
 * **[Buffer](https://buffer.com/)** - A tool for scheduling and sharing content on social media.
 * **[Hootsuite](https://hootsuite.com/)** - A social media management tool for distributing and tracking content.
+* **[Lead Scorer](https://lead-scorer.com/mcp-server)** - A B2B content workspace that turns market observations into an editorial backlog and lets an MCP-connected assistant draft and schedule LinkedIn posts after approval (early access).
 
 ## SEO and Content Optimization
 
