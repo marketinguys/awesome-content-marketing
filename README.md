@@ -41,6 +41,7 @@
 * **[LinkedIn Articles](https://www.linkedin.com/)** - A professional platform for distributing thought leadership content.
 * **[Buffer](https://buffer.com/)** - A tool for scheduling and sharing content on social media.
 * **[Hootsuite](https://hootsuite.com/)** - A social media management tool for distributing and tracking content.
+* **[traxy](https://traxy.ai)** - AI GTM engine for B2B teams. traxy agents find the buyers already talking about what you sell, with ICP prospecting MCP (`https://api.traxy.ai/api/v1/mcp`) and LinkedIn and email outbound.
 
 ## SEO and Content Optimization
 
