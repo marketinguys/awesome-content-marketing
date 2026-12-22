@@ -37,6 +37,7 @@
 ## Content Distribution Platforms
 
 * **[Medium](https://medium.com/)** - A platform for publishing and distributing written content.
+* **[PostEverywhere](https://posteverywhere.ai/)** - AI-powered social media scheduling and cross-posting platform across LinkedIn, X, Instagram, TikTok, YouTube, and Threads.
 * **[Substack](https://substack.com/)** - A newsletter platform for reaching your audience directly.
 * **[LinkedIn Articles](https://www.linkedin.com/)** - A professional platform for distributing thought leadership content.
 * **[Buffer](https://buffer.com/)** - A tool for scheduling and sharing content on social media.
