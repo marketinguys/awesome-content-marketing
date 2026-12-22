@@ -57,6 +57,7 @@
 * **[ContentSquare](https://contentsquare.com/)** - Advanced analytics for measuring content engagement.
 * **[Chartbeat](https://www.chartbeat.com/)** - Real-time content analytics for publishers.
 * **[Crazy Egg](https://www.crazyegg.com/)** - A tool for tracking content engagement and website heatmaps.
+* **[Wildcard](https://trywildcard.ai/)** - Shows which humans and AI agents visit your content and which pages they view.
 
 ## Content Marketing Strategies
 
