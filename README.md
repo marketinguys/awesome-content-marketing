@@ -29,7 +29,7 @@
 ## Content Creation Tools
 
 * **[Canva](https://www.canva.com/)** - A design tool for creating visuals, infographics, and social media content.
-* **[Grammarly](https://www.grammarly.com/)** - A writing assistant for improving grammar, tone, and readability.
+* **[Cotton for Content Marketers](https://www.heycotton.app/for/content-marketers)** - A Chrome extension that finds topics from the questions real people ask, researches with sources, drafts, and prepares pictures at the right size. * **[Grammarly](https://www.grammarly.com/)** - A writing assistant for improving grammar, tone, and readability.
 * **[Jasper](https://www.jasper.ai/)** - AI-powered content generation for blog posts, ads, and more.
 * **[Hemingway Editor](https://hemingwayapp.com/)** - A tool to improve the clarity and readability of your content.
 * **[Lumen5](https://www.lumen5.com/)** - A platform for turning blog posts into engaging videos.
