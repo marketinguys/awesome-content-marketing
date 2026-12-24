@@ -41,6 +41,7 @@
 * **[LinkedIn Articles](https://www.linkedin.com/)** - A professional platform for distributing thought leadership content.
 * **[Buffer](https://buffer.com/)** - A tool for scheduling and sharing content on social media.
 * **[Hootsuite](https://hootsuite.com/)** - A social media management tool for distributing and tracking content.
+* **[Sofia](https://www.sofia-post.com/en)** - Schedule social posts from a shared photo library and compare engagement across networks.
 
 ## SEO and Content Optimization
 
