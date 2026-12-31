@@ -33,6 +33,7 @@
 * **[Jasper](https://www.jasper.ai/)** - AI-powered content generation for blog posts, ads, and more.
 * **[Hemingway Editor](https://hemingwayapp.com/)** - A tool to improve the clarity and readability of your content.
 * **[Lumen5](https://www.lumen5.com/)** - A platform for turning blog posts into engaging videos.
+* **[AlphaDrama](https://www.getalphadrama.com/ai-commerce-video-studio)** - AI short-drama and product-to-video studio with 80+ commerce templates, packaging text verification, and up to 2K export.
 
 ## Content Distribution Platforms
 
